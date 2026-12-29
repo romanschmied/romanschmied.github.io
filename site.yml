@@ -1,0 +1,18 @@
+site_url: "https://romanschmied.github.io"
+author:
+  name: "Roman Schmied"
+  tagline: "Tech Lead · Eye Tracking · Dr. habil. Physicist"
+  bio: "Physicist turned engineering tech lead, writing about complex systems, measurement, and the craft of building things that hold together."
+  github: "https://github.com/romanschmied"
+  linkedin: "https://www.linkedin.com/in/romanschmied/"
+  linkedin_newsletter: "https://www.linkedin.com/newsletters/foresight-from-the-backend-7526021701235732480"
+
+newsletter:
+  title: "Foresight from the Backend"
+  subtitle: "Essays on physics, systems engineering, and technical leadership."
+  base_path: "/foresight"
+
+projects:
+  - name: "Impermanence"
+    url: "https://github.com/romanschmied/impermanence"
+    description: "C++20 and Mathematica library for variables that drift with 1/f noise the longer they sit untouched (with Matteo Fadel)."

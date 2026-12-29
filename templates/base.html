@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{PAGE_TITLE}}</title>
+  <meta name="description" content="{{META_DESCRIPTION}}">
+  <link rel="canonical" href="{{CANONICAL_URL}}">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Foresight from the Backend" href="/foresight/rss.xml">
+  <meta property="og:title" content="{{PAGE_TITLE}}">
+  <meta property="og:description" content="{{META_DESCRIPTION}}">
+  <meta property="og:type" content="{{OG_TYPE}}">
+  <meta property="og:url" content="{{CANONICAL_URL}}">
+  <meta property="og:image" content="{{OG_IMAGE}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/style.css">
+  {{EXTRA_HEAD}}
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      {{HEADER_NAV}}
+    </div>
+  </header>
+
+  <main class="container">
+    {{MAIN_CONTENT}}
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; {{YEAR}} {{AUTHOR_NAME}}</span>
+      <span><a href="/foresight/">Foresight from the Backend</a> &middot; <a href="/foresight/rss.xml">RSS</a></span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<article class="essay">
+  <header class="essay-header">
+    <div class="essay-kicker">
+      <a href="/foresight/">Foresight from the Backend</a> &middot; Issue #{{ISSUE_NUM}}{{DRAFT_BADGE}}
+    </div>
+    <h1>{{POST_TITLE}}</h1>
+    <div class="essay-meta">
+      <time datetime="{{DATE_ISO}}">{{DATE_HUMAN}}</time> &middot; {{READING_MIN}} min read
+    </div>
+  </header>
+
+  {{COVER_HTML}}
+
+  <div class="essay-body">
+    {{BODY_HTML}}
+  </div>
+
+  {{APPENDIX_HTML}}
+
+  <footer class="essay-footer">
+    <div class="essay-tags">{{TAGS_HTML}}</div>
+    <div class="essay-actions">
+      {{LINKEDIN_LINK}}
+      <a class="pill-link secondary" href="/foresight/rss.xml">RSS Feed</a>
+    </div>
+  </footer>
+
+  <nav class="post-nav" aria-label="Adjacent essays">
+    {{PREV_LINK}}
+    {{NEXT_LINK}}
+  </nav>
+</article>
